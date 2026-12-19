@@ -59,8 +59,8 @@ WACC of 8.3% (CAPM with a Blume-adjusted 2-year weekly beta of 0.89), mid-year c
 
 | File | What it is |
 |---|---|
-| [`report/Dorman-Products-DORM-Initiation-Dec-2026.pdf`](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf) | Full equity research report (6 pages) |
-| [`model/Dorman-Products-DORM-Model-Dec-2026.xlsx`](model/Dorman-Products-DORM-Model-Dec-2026.xlsx) | Working Excel model (click, then "Download raw file" to open in Excel) |
+| [`report/Dorman-Products-DORM-Initiation-Dec-2026.pdf`](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf) | Full equity research report |
+| [`model/Dorman-Products-DORM-Model-Dec-2026.xlsx`](model/Dorman-Products-DORM-Model-Dec-2026.xlsx) | Excel model |
 
 ## Sources
 
