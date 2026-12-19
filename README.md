@@ -7,12 +7,12 @@
 | **Company** | Dorman Products, Inc. (NASDAQ: DORM), US auto aftermarket parts |
 | **Report date** | 8 December 2026 (market data as of 30 October 2026) |
 | **Rating / price target** | Hold / $126.00 |
-| **Valuation** | Probability-weighted DCF (Best 20%, Standard 60%, Worst 20%), comparables as cross-check |
+| **Valuation** | Probability-weighted DCF (Best 20%, Standard 60%, Worst 20%), comparables (cross-check) |
 | **Model** | Integrated three-statement model with debt schedule, WACC build, scenarios and sensitivities |
 
 ## 📄 Read the report
 
-**[Open the full 6-page report (PDF)](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf)**. It opens directly in the browser.
+**[Open the full 6-page report (PDF)](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf)**
 
 [![First page of the report](images/report-page-1.jpg)](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf)
 
